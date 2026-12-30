@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenden</title>
+    <!--Tailwind css cdn link-->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!--Responsive Navbar-->
+    <nav class="bg-green-100 p-3 flex items-center justify-between shadow-xl sticky top-0 z-10 ">
+        <h1 class="text-2xl"> Greenden</h1>
+
+        <svg id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="w-6 h-6 md:hidden cursor-pointer md:hidden">
+            <path fill-rule="evenodd"
+                d="M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75ZM2 10a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 10Zm0 5.25a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75Z"
+                clip-rule="evenodd" />
+        </svg>
+
+
+        <ul class="flex gap-5 text-gray-600 hidden md:flex">
+            <li>
+                <a class="hover:underline hover:text-black" href="index.html"> Home</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover:text-black" href="products.html"> Product</a>
+            </li>
+
+            <li>
+                <a class="hover:underline hover:text-black" href="contact.html"> Contact</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!--Our Products-->
+    <section class="text-center">
+        <h1 class="text-3xl font-bold mt-5">Our Products</h1>
+        <br>
+        <input type="text" placeholder=" Search for a product..." class="border border-black" style="width: 80%;">
+    </section>
+
+    <!--Products-->
+    <section class="p-4 text-center">
+        <div class="grid grid-cols-2 md:grid-cols-4 text-center mt-5 gap-5">
+            <div>
+                <img src="./images/bs1.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>Rose Plant</h1>
+                <p>$20</p>
+            </div>
+
+            <div>
+                <img src="./images/Untitled Design (1).png"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>Lily Plant</h1>
+                <p>$20</p>
+            </div>
+
+            <div>
+                <img src="./images/bs3.jpg" class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>Snake Plant</h1>
+                <p>$20</p>
+            </div>
+
+            <div>
+                <img src="./images/bs4.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>Spider Plant</h1>
+                <p>$20</p>
+            </div>
+
+            <div>
+                <img src="./images/pro5.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>Jade Plant</h1>
+                <p>$15</p>
+            </div>
+
+            <div>
+                <img src="./images/pro6.png"
+                    class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>ZZ Plant</h1>
+                <p>$15</p>
+            </div>
+
+            <div>
+                <img src="./images/pro7.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>Areca Plant</h1>
+                <p>$25</p>
+            </div>
+
+            <div>
+                <img src="./images/pro8.png" class="inline hover:shadow-xl transform hover:-translate-y-2">
+                <h1>Rubber Plant</h1>
+                <p>$10</p>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer-->
+    <section class="bg-green-100 p-10 flex flex-col gap-5">
+        <h1 class="text-4xl font-bold">Greenden</h1>
+        <p> We bring nature into your home with healthy, hand-picked plants</p>
+        <p>@ 2026 Greenden.com</p>
+    </section>
